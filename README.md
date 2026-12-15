@@ -1,3 +1,4 @@
+
 # responses.js
 
 A lightweight Express.js server that implements a translation layer between the two main LLM APIs currently available, Responses API and Chat Completions. Works with any Chat Completion API, local or remotely hosted.
